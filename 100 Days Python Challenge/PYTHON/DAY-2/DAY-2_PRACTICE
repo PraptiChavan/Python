@@ -1,0 +1,114 @@
+#Data Types
+
+#String
+print("Hello"[0])
+print("Hello"[-1])
+# This method to pull a character from a string is called subscripting
+#Number in sqare brackets are used to pull out a particular element from a string
+
+
+
+#Integer
+print(123+345)
+print(123_456_789)
+
+
+
+#Float
+print(3.14159)
+
+
+
+#Boolean
+True
+False
+
+
+
+#Type Error, Type Checking and Type Conversion
+num_char = len(input("What is your name?"))
+print(type(num_char))
+new_num_char = str(num_char)
+print("Your name has " + new_num_char + " characters.")
+a = float(123)
+print(type(a))
+print(70 + float("100.5"))
+print(str(70) + str(100))
+
+
+
+two_digit_number = input()
+print (int(two_digit_number[0])+int(two_digit_number[1]))
+
+
+
+#Mathematical Operations
+print(3 + 5)
+print(7 - 4)
+print(3 * 2)
+print(6 / 2)
+print(2 ** 3)
+
+
+
+#PEMDASLR
+#Parentheses ()
+#Exponents **
+#Multiplication *
+#Division /
+#Addition +
+#Subtraction -
+#Left to Right
+print(3 * 3 + 3 / 3 - 3)
+print(3 * (3 + 3) / 3 - 3)
+
+
+
+height = input()
+weight = input()
+BMI=(int(weight))/((float(height))**2)
+print(int(BMI))
+
+
+
+#Number Manipulation and F Strings in Python 
+print(8/3)
+print(int(8/3))
+print(round(8/3))
+print(round(8 / 3, 2))#2 is the number of digits you wanna round to
+print(round(2.66666, 2))
+print(8//3)#floor division
+print(type(8 // 3))
+print(8 / 3)
+print(type(8 / 3))
+
+
+
+result = 4 / 2
+result /= 2
+print(result)
+
+
+
+score = 0
+#User scores a point
+#score += 1
+#score -= 1
+#score *= 1
+#score /= 1
+#print(score)
+
+
+#score = 0
+#print("Your score is" + str(score))
+
+height = 1.8
+isWinning = True
+print(f"Your score is {score}, your height is {height}, you are winning is {isWinning}")
+
+
+
+age = input()
+years = 90 - int(age)
+weeks = years * 52
+print(f"You have {weeks} weeks left.")

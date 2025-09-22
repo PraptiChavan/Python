@@ -1,0 +1,48 @@
+print("Hello World!")
+print("Hello World!\nHello World!")
+print("Hello" + " " + "Bliss")
+
+
+
+print("Day1 - String Manipulation")
+print('String Concatenation is done with the "+" sign.')
+
+
+
+print("What is your name? ")
+input("What is your name? ")
+print("Hello " + input("What is your name? "))
+
+
+
+num1=int(input())
+num2=int(input())
+print(num1+num2)
+
+
+
+print(len(input("What is your name? ")))
+
+
+
+name=input("What is your name? ")
+print(name)
+
+
+
+name="Bliss"
+print(name)
+name="Prapti"
+print(name)
+
+
+
+a=input()
+b=input()
+temp=a
+a=b
+b=temp
+print("a: " + a)
+print("b: " + b)
+
+

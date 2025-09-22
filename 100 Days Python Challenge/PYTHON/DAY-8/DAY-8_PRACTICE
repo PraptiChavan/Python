@@ -1,0 +1,56 @@
+#Simple Function
+def greet():
+  print("Hello Prapti")
+  print("How do you do Prapti?")
+  print("Isn't the weather nice today?")
+greet()
+
+
+
+#Function that allows for input
+#'name' is the parameter.
+#'Prapti' is the argument.
+def greet_with_name(name):
+  print(f"Hello {name}")
+  print(f"How do you do {name}?")
+greet_with_name("Prapti")
+
+
+
+#Functions with more than 1 input
+def greet_with(name, location):
+  print(f"Hello {name}")
+  print(f"What is it like in {location}?")
+#Calling greet_with() with Positional Arguments
+#greet_with("Prapti", "Nowhere")
+
+
+
+#Calling greet_with() with Keyword Arguments
+greet_with(location="London", name="Prapti")
+
+
+
+import math
+def paint_calc(height, width, cover):
+  num_cans = (height * width) / cover
+  round_up_cans = math.ceil(num_cans)
+  print(f"You'll need {round_up_cans} cans of paint.")
+test_h = int(input()) # Height of wall (m)
+test_w = int(input()) # Width of wall (m)
+coverage = 5
+paint_calc(height=test_h, width=test_w, cover=coverage)
+
+
+
+def prime_checker(number):
+  is_prime = True
+  for i in range(2, number):
+    if number % i == 0:
+      is_prime = False
+  if is_prime:
+    print("It's a prime number.")
+  else:
+    print("It's not a prime number.")
+n = int(input()) # Check this number
+prime_checker(number=n)
